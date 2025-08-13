@@ -6,6 +6,6 @@ Figma is a widely adopted interface design and prototyping tool, primarily used 
 
 ## Why XR
 Re-designing Figma’s prototype review process in an XR environment allows designers to immerse themselves in realistic usage scenarios. This includes simulating device dimensions in true scale, placing the interface within representative physical contexts, and reproducing environmental factors such as background noise or spatial acoustics. Such immersion enables more accurate evaluation of design legibility, interaction ergonomics, and overall user experience prior to development.
+![ChatGPT Image 2025年8月14日 05_53_09](https://chatgpt.com/s/m_689cedbfee6c8191834f0f654d6a0e80)
 
-![ChatGPT Image 2025年8月14日 05_53_09](https://github.com/user-attachments/assets/d08d92ff-6f7a-4c55-b05c-25549183e364)
 Drawn by Chatgpt
