@@ -7,9 +7,6 @@ Figma is a widely adopted interface design and prototyping tool, primarily used 
 **Why XR**  
 Re-designing Figma’s prototype review process in an XR environment allows designers to immerse themselves in realistic usage scenarios. This includes simulating device dimensions in true scale, placing the interface within representative physical contexts, and reproducing environmental factors such as background noise or spatial acoustics. Such immersion enables more accurate evaluation of design legibility, interaction ergonomics, and overall user experience prior to development.
 
-<img width="1024" height="1024" alt="虚拟设计校园示意图" src="https://github.com/user-attachments/assets/6d0ca1d5-425c-41f6-8d9b-94f0fc6e62a4" />
-Drawn by ChatGPT
-
 ---
 
 ## User Tasks & Goals
@@ -26,8 +23,6 @@ Goal: Assess readability, usability, and comfort of the design under realistic u
 Task: Place and hold virtual device frames within simulated physical environments (e.g., café, public transport, office desk).  
 Goal: Identify potential ergonomic issues, interaction difficulties, and attention challenges in typical use contexts.
 
-<img width="1024" height="1024" alt="虚拟现实用户的日常场景" src="https://github.com/user-attachments/assets/45310c54-4c1a-47a1-a203-153e311e5245" />
-Drawn by ChatGPT
 ---
 
 ## Iteration & Refinement Evidence
