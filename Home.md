@@ -7,11 +7,10 @@ Enhancing interface evaluation through realistic device, environment, and acoust
 FigmaXR brings interface design testing into VR, enabling true-to-scale device simulation, environmental control, and contextual placement for realistic usability evaluation.
 
 ## DESIGN Concept/14-08-2025
-- [App to Redesign in XR](link)
-- [User Tasks & Goals](link)
-- [Iteration & Refinement](link)
-- [XR Concept & Interactions](link)
-- [Initial Testing Plan](link)
-- [Design Visuals](link)
-
+- [App to Redesign in XR](link1)
+- [User Tasks & Goals](link2)
+- [Iteration & Refinement](link3)
+- [XR Concept & Interactions](link4)
+- [Initial Testing Plan](link5)
+- [Design Visuals](link6)
 
