@@ -6,4 +6,4 @@ Enhancing interface evaluation through realistic device, environment, and acoust
 ## Overview
 FigmaXR brings interface design testing into VR, enabling true-to-scale device simulation, environmental control, and contextual placement for realistic usability evaluation.
 
-##[DESIGN Concept/14-08-2025](link)
+##[DESIGN Concept/14-08-2025]([DESIGN Concept/14-08-2025](https://github.com/Zhydrogenn/ZhangShiqing_DECO2300_2025/wiki/link))
