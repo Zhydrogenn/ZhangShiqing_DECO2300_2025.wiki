@@ -8,3 +8,4 @@ FigmaXR brings interface design testing into VR, enabling true-to-scale device s
 
 ## [DESIGN Concept/14-08-2025](DESIGN-Concept-14‐08‐2025)
 ## [IP1 Evaluation1/04-09-2025](IP1-Evaluation1-04‐09‐2025)
+## [IP2 Update/28-09-2025](IP2-Update-28‐09‐2025)
